@@ -1,0 +1,7 @@
+Day	         Main objective
+1	    FulfillX: project setup and architecture
+2	    FulfillX: customer and restaurant modules
+3	    FulfillX: order management
+4	    FulfillX: lifecycle and driver assignment
+5	    FulfillX: Redis and Kafka
+6	    FulfillX: tests and Docker
