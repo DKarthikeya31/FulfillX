@@ -12,7 +12,7 @@ This project focuses on backend engineering, REST API development, database desi
 
 ## 2. Problem Statement
 
-A food delivery platform must coordinate multiple independent entities:
+A food delivery platform must coordinate multiple independent entities
 
 - Customers placing orders.
 - Restaurants accepting and preparing orders.
